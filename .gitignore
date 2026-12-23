@@ -1,0 +1,38 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# AI weights & local biometric / attendance data
+/.deepface/
+/TrainingImage/
+/TrainingImageLabel/
+/Attendance/
+/StudentDetails/
+/mongo_data/
+
+# IDE / OS / Logs
+.idea/
+.vscode/
+*.log
+*.stackdump
+.DS_Store
+Thumbs.db
